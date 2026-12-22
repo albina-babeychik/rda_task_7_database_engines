@@ -16,7 +16,7 @@ CREATE TABLE GeoIPCache (
 
 CREATE TABLE ProductDescription (
     ID INT NOT NULL,
-    Description TEXT,
+    Description TEXT NOT NULL,
     ProductID INT NOT NULL,
     CountryID INT NOT NULL,
     PRIMARY KEY (ID),
@@ -26,7 +26,7 @@ CREATE TABLE ProductDescription (
 CREATE TABLE Logs (
     ID INT NOT NULL,
     Timestamp DATETIME NOT NULL,
-    Message TEXT,
+    Message TEXT NOT NULL,
     PRIMARY KEY (ID)
 ) ENGINE=BLACKHOLE;
 
