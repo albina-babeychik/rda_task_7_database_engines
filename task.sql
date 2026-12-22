@@ -36,7 +36,7 @@ CREATE TABLE Logs (
 
 -- Create a table for storing reporting data, which will be send to a separate application in the CSV format for analytics purposes (Columns:  Date, ProductName, Orders)
 CREATE TABLE ReportingData (
-    Date DATE,
-    ProductName VARCHAR(100),
+    Date DATE NOT NULL,
+    ProductName VARCHAR(100) NOT NULL,
     Orders INT NOT NULL
 ) ENGINE=CSV;
